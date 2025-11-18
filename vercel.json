@@ -1,5 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/:match*", "destination": "https://silvatechsolutionsv1.top/:match*" }
+    { "source": "/:match*", "destination": "https://silvatechsolutionsv1.top/:match*" }
   ]
 }
